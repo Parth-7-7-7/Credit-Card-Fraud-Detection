@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# Saved models (these can be large)
+*.joblib
+
+# Data files (these are too large for Git)
+*.csv
+
+# VS Code settings
+.vscode/

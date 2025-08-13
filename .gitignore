@@ -1,12 +1,16 @@
-# Python virtual environment
+# Python virtual environment & cache
 venv/
 __pycache__/
 
-# Saved models (these can be large)
+# Saved models (can be large)
+*.pkl
 *.joblib
+*.h5
 
-# Data files (these are too large for Git)
+# Data files (NEVER upload datasets to Git)
 *.csv
+*.txt
 
-# VS Code settings
+# IDE settings
 .vscode/
+.idea/
